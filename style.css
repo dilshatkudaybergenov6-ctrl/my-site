@@ -1,0 +1,19 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial;
+}
+
+.box {
+  background: white;
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
